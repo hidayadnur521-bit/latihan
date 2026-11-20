@@ -1,7 +1,14 @@
-suhu=0
-while suhu<100:
-    print(suhu)
-    suhu+=40
+x = range(5)
+for i in x:
+    print(i)
 
-if suhu>50:
-    print("suhu naik")
+print("\n")
+
+x = range(2,9,3)
+for i in x:
+    print(i)
+
+print("\n")
+
+for i in range(1,6,2):
+    print(i)

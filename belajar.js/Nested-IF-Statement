@@ -1,0 +1,71 @@
+<!DOCTYPE html> 
+
+<html Lang="id">
+
+<head>
+
+<meta charset="UTF-8" />
+
+content="width=device-width, initial-scale=1.0" />
+
+<meta name="viewport"
+
+<title>JavaScript</title>
+
+</head>
+
+<body>
+
+<h2>Contoh Nested IF</h2>
+
+<script>
+
+prompt("Berapa umur Anda?", 0);
+
+Let umur
+
+umur = parseInt(umur);
+
+Let punyaSIM = prompt("Apakah Anda punya SIM? (ya/tidak)");
+
+punyaSIM = punyaSIM.toLowerCase();
+
+if (umur >= 17) {
+
+if (punyaSIM == "ya") {
+
+document.write(
+
+"<p>Umur " + umur +" tahun dan punya SIM: Boleh mengemudi</p>"
+
+} else
+
+document.write(
+
+"<p>Umur
+
+umur+
+
+" tahun tapi belum punya SIM: Tidak boleh mengemudi</p>"
+
+else {
+
+document.write(
+
+"<p>Umur"+ umur
+
+tahun:
+
+Masih di
+
+bawah
+
+untuk mengemudi</p>"
+
+5/7
+
+</script>
+
+</body>
+
+</html>
